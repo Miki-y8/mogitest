@@ -1,0 +1,33 @@
+.login-form__heading {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.entry__name {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 30px 0 10px 0;
+}
+
+.input {
+    width: 100%;
+    height: 60px;
+    padding: 4px;
+}
+
+.listform{
+   
+}
+.attendancelist__heading{
+    color: red;
+}
+
+.detail-title{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30px;
+
+}
